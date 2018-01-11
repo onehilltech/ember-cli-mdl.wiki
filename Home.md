@@ -1,2 +1,4 @@
-## Components
+Reference Guide
+
+* [[Components]]
 
