@@ -14,7 +14,7 @@ Transient popup notifications.
 ## Usage
 
 ```handlebars
-{{mdl-snackbar message="Your message has been deleted" 
+{{mdl-snackbar message="Your message has been deleted." 
                action=(action "undo")
                actionText="Undo"}}
 ```
