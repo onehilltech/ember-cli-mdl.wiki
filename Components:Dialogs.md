@@ -20,8 +20,15 @@ Modal windows for dedicated user input.
 ## Usage
 
 ```handlebars
-{{#mdl-badge value=4}}Number{{/mdl-badge}}
+{{#mdl-dialog show=confirm
+              title="Are you sure?"
+              positive=(action "agree")
+              positiveText="Yes"
+              close=(action "agree")}}
+  <p>Allowing us to collect data will let us get you the information you want faster.</p>
+{{/mdl-dialog}}
 ```
+
 ## Additional Resources
 
-* https://getmdl.io/components/index.html#badges-section
+* https://getmdl.io/components/index.html#dialog-section
