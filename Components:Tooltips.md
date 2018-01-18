@@ -14,6 +14,7 @@ Useful information on hover.
 
 ```handlebars
 {{mdl-icon-button "mood" color="primary" tooltip="Mood button" tooltipLarge=true}}```
+```
 
 ## Additional Resources
 
