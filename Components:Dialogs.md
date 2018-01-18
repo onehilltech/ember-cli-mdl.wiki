@@ -29,6 +29,16 @@ Modal windows for dedicated user input.
 {{/mdl-dialog}}
 ```
 
+## Implementation Details
+
+### Action return value
+
+The return value for the action attached to the positive, neutral, or negative attribute
+can be either `true`, `false`, or a `Promise`. If the return value for the action is `true`,
+then the dialog will close. If the return value is `false`, then the dialog will not close.
+Lastly, if the return value is a `Promise`, the `Promise` settlement will determine if the
+dialog will close or remain open.
+
 ## Additional Resources
 
 * https://getmdl.io/components/index.html#dialog-section
