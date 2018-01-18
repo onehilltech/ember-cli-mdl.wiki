@@ -24,7 +24,7 @@ Modal windows for dedicated user input.
               title="Are you sure?"
               positive=(action "agree")
               positiveText="Yes"
-              close=(action "agree")}}
+              negativeText="No"}}
   <p>Allowing us to collect data will let us get you the information you want faster.</p>
 {{/mdl-dialog}}
 ```
