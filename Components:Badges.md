@@ -2,9 +2,11 @@
 
 Small status descriptors for UI elements.
 
-## Tag
+## Element
 
 ```{{mdl-badge}}```
+
+### Child Elements
 
 ## Attributes
 
