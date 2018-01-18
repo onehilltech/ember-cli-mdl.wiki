@@ -4,11 +4,13 @@ Small status descriptors for UI elements.
 
 ## Element
 
-```{{mdl-badge overlap=[true|false] background=[true|false] value=value}}```
+```handlebars
+{{mdl-badge overlap=[true|false] background=[true|false] value=value}}
+```
 
 ## Usage
 
-```javascript
+```handlebars
 {{#mdl-badge value=4}}Number{{/mdl-badge}}
 ```
 ## Additional Resources
