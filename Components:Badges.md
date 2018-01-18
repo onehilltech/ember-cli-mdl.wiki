@@ -6,8 +6,6 @@ Small status descriptors for UI elements.
 
 ```{{mdl-badge}}```
 
-### Child Elements
-
 ## Attributes
 
 ## Usage
