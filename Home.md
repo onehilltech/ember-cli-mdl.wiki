@@ -9,5 +9,15 @@
 * [[Cards|Components:Cards]]
 * [[Chips|Components:Chips]]
 * [[Dialogs|Components:Dialogs]]
+* [[Layouts|Components:Layouts]]
+* [[Lists|Components:Lists]]
+* [[Loading|Components:Loading]]
+* [[Menus|Components:Menus]]
+* [[Sliders|Components:Sliders]] 
+* [[Snackbar|Components:Snackbar]]
+* [[Tables|Components:Tables]]
+* [[Toggles|Components:Toggles]]
+* [[Text Fields|Components:TextFields]]
+* [[Tooltips|Components:Tooltips]]
 
 
