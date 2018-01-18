@@ -6,8 +6,8 @@ Represents complex entities in small blocks.
 
 ```handlebars
 {{mdl-chip text=[string]                # text displayed in chip
-           contact=[string]             # contact initials
-           deletable=[true|false]       # the chip can be deleted
+           contact=[string]             # [optional] contact initials
+           deletable=[true|false]       # [optional] the chip can be deleted
 }}
 ```
 
