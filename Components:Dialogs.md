@@ -29,7 +29,7 @@ Modal windows for dedicated user input.
 {{/mdl-dialog}}
 ```
 
-## Implementation Details
+## Usage Details
 
 ### Action return value
 
