@@ -4,11 +4,7 @@ Small status descriptors for UI elements.
 
 ## Element
 
-```{{mdl-badge}}```
-
-## Attributes
-
-## Usage
+```{{mdl-badge overlap=[true|false] background=[true|false]}}```
 
 ## Additional Resources
 
