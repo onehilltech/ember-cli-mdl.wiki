@@ -8,4 +8,4 @@
 
 ## Additional Resources
 
-https://getmdl.io/components/index.html#badges-section
+* https://getmdl.io/components/index.html#badges-section
