@@ -1,6 +1,10 @@
 ## Description
 
+Small status descriptors for UI elements.
+
 ## Tag
+
+```{{mdl-badge}}```
 
 ## Attributes
 
