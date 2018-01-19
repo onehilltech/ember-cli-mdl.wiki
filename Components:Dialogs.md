@@ -45,7 +45,11 @@ If the `Promise` is rejected, then the dialog will remain open.
 ### Programmatically closing the dialog
 
 The dialog can be closed programmatically by setting the `show` attribute to 
-false.
+false. 
+
+### Reseting the show attribute
+
+When the dialog is closed, the `show` attribute is automatically set to `false`.
 
 ## Additional Resources
 
