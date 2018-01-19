@@ -39,15 +39,21 @@ Variations on Material Design buttons.
 
 ### Regular Button
 
+```handlebars
 {{#mdl-button click=(action "next") colored=true}}Next{{/mdl-button}}
+```
 
 ### Floating Action Button
 
+```handlebars
 {{#mdl-fab click=(action "next") color="accent"}}{{mdl-icon "add"}}{{/mdl-fab}}
+```
 
 ### Icon Button
 
+```handlebars
 {{mdl-icon-button "mood" mini=true click=(action "toggleMood")}}
+```
 
 ## Additional Resources
 
