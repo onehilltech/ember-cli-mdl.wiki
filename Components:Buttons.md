@@ -25,6 +25,16 @@ Variations on Material Design buttons.
 }}
 ```
 
+### Floating Action Button
+
+```handlebars
+{{mdl-fab click=(action "clicked")   # [optional] action called when button clicked
+          mini=[true|false]          # [optional] minifies the button
+          colored=[true|false]       # [optional] button is colored
+          color=[primary|accent]     # [optional] button color
+}}
+```
+
 ## Usage
 
 
