@@ -13,7 +13,7 @@ Modal windows for dedicated user input.
              neutralText=[true|false]      # [optional] Neutral button text
              negative=[action]             # [optional] Action invoked when negative button clicked
              negativeText=[true|false]     # [optional] Negative button text
-             close=[action]                # [optional] Action invoked when dialog closed
+             closed=[action]               # [optional] Action invoked after dialog is closed
 }}
 ```
 
@@ -31,13 +31,16 @@ Modal windows for dedicated user input.
 
 ## Usage Details
 
-### Action return value
+### Canceling dialog close
 
-The return value for the action attached to the positive, neutral, or negative attribute
-can be either `true`, `false`, or a `Promise`. If the return value for the action is `true`,
-then the dialog will close. If the return value is `false`, then the dialog will not close.
-Lastly, if the return value is a `Promise`, the `Promise` settlement will determine if the
-dialog will close or remain open.
+Return `false` from a button action to prevent the dialog from closing after its 
+corresponding button is pressed.
+
+### Preventing dialog from closing during asynchronous actions
+
+If the button action returns a `Promise`, then the dialog will not close until
+the promise is settled. If the `Promise` is resolved, the the dialog will close.
+If the `Promise` is rejected, then the dialog will remain open.
 
 ## Additional Resources
 
