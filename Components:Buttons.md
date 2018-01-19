@@ -9,8 +9,8 @@ Variations on Material Design buttons.
 ```handlebars
 {{mdl-button flat=[true|false]            # make the button flat; default is raised
              click=(action "clicked")     # [optional] action called when button clicked
-             colored=[true|false]         # [optional] the button is colored
-             color=[primary|accent]       # [optional] the button color 
+             color=[primary|accent]       # [optional] button color; default is primary
+             colored=[true|false]         # [optional] automatically select primary or accent
 }}
 ```
 
@@ -20,8 +20,8 @@ Variations on Material Design buttons.
 {{mdl-icon-button [icon]                     # name of the material icon
                   click=(action "clicked")   # [optional] action called when button clicked
                   mini=[true|false]          # [optional] minifies the button
-                  colored=[true|false]       # [optional] the button is colored
-                  color=[primary|accent]     # [optional] the button color
+                  color=[primary|accent]     # [optional] button color; default is primary
+                  colored=[true|false]       # [optional] automatically select primary or accent
 }}
 ```
 
@@ -30,13 +30,24 @@ Variations on Material Design buttons.
 ```handlebars
 {{mdl-fab click=(action "clicked")   # [optional] action called when button clicked
           mini=[true|false]          # [optional] minifies the button
-          colored=[true|false]       # [optional] button is colored
-          color=[primary|accent]     # [optional] button color
+          color=[primary|accent]     # [optional] button color; default is primary
+          colored=[true|false]       # [optional] automatically select primary or accent
 }}
 ```
 
 ## Usage
 
+### Regular Button
+
+{{#mdl-button click=(action "next") colored=true}}Next{{/mdl-button}}
+
+### Floating Action Button
+
+{{#mdl-fab click=(action "next") color="accent"}}{{mdl-icon "add"}}{{/mdl-fab}}
+
+### Icon Button
+
+{{mdl-icon-button "mood" mini=true click=(action "toggleMood")}}
 
 ## Additional Resources
 
