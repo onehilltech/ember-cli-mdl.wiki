@@ -5,7 +5,10 @@ Small status descriptors for UI elements.
 ## Element
 
 ```handlebars
-{{mdl-badge overlap=[true|false] background=[true|false] value=value}}
+{{mdl-badge value=[string]             # Value displayed in the badge
+            background=[true|false]    # [optional] Applies open-circle effect to badge
+            overlap=[true|false]       # [optional] Make the badge overlap with its container
+}}
 ```
 
 ## Usage
