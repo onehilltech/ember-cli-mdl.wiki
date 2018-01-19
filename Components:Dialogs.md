@@ -42,6 +42,11 @@ If the button action returns a `Promise`, then the dialog will not close until
 the promise is settled. If the `Promise` is resolved, the the dialog will close.
 If the `Promise` is rejected, then the dialog will remain open.
 
+### Programmatically closing the dialog
+
+The dialog can be closed programmatically by setting the `show` attribute to 
+false.
+
 ## Additional Resources
 
 * https://getmdl.io/components/index.html#dialog-section
