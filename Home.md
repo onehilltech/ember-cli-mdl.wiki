@@ -13,6 +13,7 @@
 * [[Lists|Components:Lists]]
 * [[Loading|Components:Loading]]
 * [[Menus|Components:Menus]]
+* [[Select Field|Components:SelectField]] 
 * [[Sliders|Components:Sliders]] 
 * [[Snackbar|Components:Snackbar]]
 * [[Tables|Components:Tables]]
