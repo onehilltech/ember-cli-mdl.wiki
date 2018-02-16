@@ -16,7 +16,9 @@ Dropdown select input field.
 ## Usage
 
 ```handlebars
-{{mdl-selectfield options=classifications change=(action (mut classficiation) value="target.value")}}
+{{mdl-selectfield options=classifications 
+                  change=(action (mut classficiation) value="target.value")
+}}
 ```
 
 The select field above will get its options from the `classifications` variable in
